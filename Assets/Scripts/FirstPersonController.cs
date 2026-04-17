@@ -1,3 +1,4 @@
+using System;
 using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -117,4 +118,13 @@ public class FirstPersonController : MonoBehaviour
             Gizmos.DrawSphere(feet.position, detectionRadius);
         }
     }
+
+    // Sustituye al CollitionEnter pero para un CharacterController
+    /*private void OnControllerColliderHit(ControllerColliderHit hit)
+    {
+        if (hit.gameObject.CompareTag("nigger"))
+        {
+            
+        }
+    }*/
 }
